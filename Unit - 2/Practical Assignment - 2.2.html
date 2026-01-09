@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Layout</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #3498db;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0;
+        }
+
+        .sidebar {
+            background-color: #2ecc71;
+            color: white;
+            padding: 20px;
+            width: 250px;
+            box-sizing: border-box;
+            float: left;
+        }
+
+        .content {
+            background-color: #ffffff;
+            padding: 20px;
+            flex: 1;
+            box-sizing: border-box;
+            float: left;
+        }
+
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* Mobile: <600px */
+        @media (max-width: 599px) {
+            .container {
+                flex-direction: column; /* stack elements vertically */
+            }
+            .sidebar, .content {
+                width: 100%;
+                float: none;
+            }
+        }
+
+        /* Tablet: 600px – 900px */
+        @media (min-width: 600px) and (max-width: 899px) {
+            .container {
+                flex-direction: row;
+            }
+            .sidebar {
+                width: 30%;
+            }
+            .content {
+                width: 70%;
+            }
+        }
+
+        /* Desktop: >900px */
+        @media (min-width: 900px) {
+            .container {
+                flex-direction: row;
+            }
+            .sidebar {
+                width: 250px; /* fixed width sidebar */
+            }
+            .content {
+                flex: 1;
+            }
+        }
+
+        /* Optional styling */
+        h2 {
+            margin-top: 0;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Responsive Layout</h1>
+    </header>
+    <div class="container clearfix">
+        <div class="sidebar">
+            <h2>Sidebar</h2>
+            <p>Navigation links or widgets go here.</p>
+            <ul>
+                <li><a href="#" style="color:white;">Link 1</a></li>
+                <li><a href="#" style="color:white;">Link 2</a></li>
+                <li><a href="#" style="color:white;">Link 3</a></li>
+            </ul>
+        </div>
+        <div class="content">
+            <h2>Main Content</h2>
+            <p>This is the main content area. On mobile screens, this will stack below the header and sidebar. On tablet screens, it will sit next to the sidebar. On desktops, it expands alongside the fixed-width sidebar.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin euismod, purus id efficitur dictum, quam justo ultricies erat, a feugiat nulla nisi id lectus.</p>
+        </div>
+    </div>
+</body>
+</html>

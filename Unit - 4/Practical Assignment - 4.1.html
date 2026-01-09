@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Array Methods</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 25px;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        pre {
+            background-color: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+
+        code {
+            background-color: #eef;
+            padding: 3px 6px;
+            border-radius: 4px;
+        }
+
+        .highlight {
+            background-color: #ecf0f1;
+            padding: 10px;
+            border-left: 5px solid #3498db;
+            margin: 15px 0;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px 5px 5px 0;
+            border: none;
+            background-color: #3498db;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        #output {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Array Methods in JavaScript</h1>
+
+    <h2>What is an Array?</h2>
+    <p>
+        An array in JavaScript is a data structure used to store multiple values
+        in a single variable. JavaScript provides built-in methods to add or
+        remove elements from an array.
+    </p>
+
+    <div class="highlight">
+        <strong>Initial Array:</strong>
+        <p id="arrayDisplay"></p>
+    </div>
+
+    <h2>1. push()</h2>
+    <p>
+        The <code>push()</code> method adds one or more elements to the
+        <strong>end</strong> of an array.
+    </p>
+
+    <pre>
+array.push("Orange");
+    </pre>
+
+    <h2>2. pop()</h2>
+    <p>
+        The <code>pop()</code> method removes the <strong>last element</strong>
+        from an array.
+    </p>
+
+    <pre>
+array.pop();
+    </pre>
+
+    <h2>3. shift()</h2>
+    <p>
+        The <code>shift()</code> method removes the <strong>first element</strong>
+        from an array.
+    </p>
+
+    <pre>
+array.shift();
+    </pre>
+
+    <h2>4. unshift()</h2>
+    <p>
+        The <code>unshift()</code> method adds one or more elements to the
+        <strong>beginning</strong> of an array.
+    </p>
+
+    <pre>
+array.unshift("Mango");
+    </pre>
+
+    <h2>Try It Yourself</h2>
+    <button onclick="addItem()">push()</button>
+    <button onclick="removeItem()">pop()</button>
+    <button onclick="removeFirst()">shift()</button>
+    <button onclick="addFirst()">unshift()</button>
+
+    <div id="output"></div>
+
+    <h2>Summary</h2>
+    <table border="1" cellpadding="10" cellspacing="0" width="100%">
+        <tr style="background-color:#3498db; color:white;">
+            <th>Method</th>
+            <th>Description</th>
+            <th>Position Affected</th>
+        </tr>
+        <tr>
+            <td>push()</td>
+            <td>Adds element(s)</td>
+            <td>End</td>
+        </tr>
+        <tr>
+            <td>pop()</td>
+            <td>Removes element</td>
+            <td>End</td>
+        </tr>
+        <tr>
+            <td>shift()</td>
+            <td>Removes element</td>
+            <td>Beginning</td>
+        </tr>
+        <tr>
+            <td>unshift()</td>
+            <td>Adds element(s)</td>
+            <td>Beginning</td>
+        </tr>
+    </table>
+
+</div>
+
+<script>
+    let fruits = ["Apple", "Banana", "Grapes"];
+
+    function displayArray() {
+        document.getElementById("arrayDisplay").innerText =
+            "Array: [" + fruits.join(", ") + "]";
+    }
+
+    function addItem() {
+        fruits.push("Orange");
+        displayArray();
+    }
+
+    function removeItem() {
+        fruits.pop();
+        displayArray();
+    }
+
+    function removeFirst() {
+        fruits.shift();
+        displayArray();
+    }
+
+    function addFirst() {
+        fruits.unshift("Mango");
+        displayArray();
+    }
+
+    displayArray();
+</script>
+
+</body>
+</html>

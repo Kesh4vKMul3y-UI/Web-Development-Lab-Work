@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Attributes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 25px;
+        }
+
+        p {
+            color: #555;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        code {
+            background-color: #eef;
+            padding: 3px 6px;
+            border-radius: 4px;
+        }
+
+        pre {
+            background-color: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+
+        .example-box {
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-left: 5px solid #3498db;
+            margin: 15px 0;
+        }
+
+        img {
+            display: block;
+            margin-top: 10px;
+            max-width: 100%;
+        }
+
+        a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Attributes in HTML</h1>
+
+    <h2>What are HTML Attributes?</h2>
+    <p>
+        <strong>HTML attributes</strong> provide additional information about
+        HTML elements. They are written inside the opening tag and usually
+        come in <code>name="value"</code> pairs.
+    </p>
+
+    <div class="example-box">
+        <strong>Syntax:</strong>
+        <pre>
+&lt;tagname attribute="value"&gt;Content&lt;/tagname&gt;
+        </pre>
+    </div>
+
+    <h2>Commonly Used HTML Attributes</h2>
+
+    <h2>1. href Attribute</h2>
+    <p>
+        The <code>href</code> attribute is used with the <code>&lt;a&gt;</code>
+        (anchor) tag. It specifies the URL of the page the link goes to.
+    </p>
+
+    <div class="example-box">
+        <pre>
+&lt;a href="https://www.example.com"&gt;Visit Example Website&lt;/a&gt;
+        </pre>
+        <a href="https://www.example.com" target="_blank">Visit Example Website</a>
+    </div>
+
+    <h2>2. src Attribute</h2>
+    <p>
+        The <code>src</code> attribute is used with the <code>&lt;img&gt;</code>
+        tag. It specifies the path to the image that should be displayed.
+    </p>
+
+    <div class="example-box">
+        <pre>
+&lt;img src="image.jpg" alt="Sample Image"&gt;
+        </pre>
+    </div>
+
+    <h2>Other Common Attributes</h2>
+    <ul>
+        <li><code>id</code> - Uniquely identifies an element</li>
+        <li><code>class</code> - Used to apply CSS styles</li>
+        <li><code>style</code> - Applies inline CSS</li>
+        <li><code>alt</code> - Provides alternate text for images</li>
+    </ul>
+
+    <h2>Why are Attributes Important?</h2>
+    <p>
+        Attributes enhance HTML elements by controlling behavior, appearance,
+        and functionality. They help in styling, linking, scripting, and
+        improving accessibility.
+    </p>
+
+</div>
+
+</body>
+</html>

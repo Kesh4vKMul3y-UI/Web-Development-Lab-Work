@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Control Flow Statements</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 20px 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        p {
+            color: #555;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        code {
+            background-color: #eef;
+            padding: 4px 6px;
+            border-radius: 4px;
+        }
+
+        pre {
+            background-color: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+
+        .highlight {
+            background-color: #ecf0f1;
+            padding: 10px;
+            border-left: 5px solid #3498db;
+            margin: 15px 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Control Flow Statements in JavaScript</h1>
+
+    <p>
+        Control flow statements in JavaScript determine the order in which
+        the program's instructions are executed. They help make decisions,
+        repeat tasks, and control the execution path of a program.
+    </p>
+
+    <h2>Types of Control Flow Statements</h2>
+    <ul>
+        <li><strong>Conditional Statements</strong> (if, else, switch)</li>
+        <li><strong>Looping Statements</strong> (for, while, do-while)</li>
+        <li><strong>Jump Statements</strong> (break, continue, return)</li>
+    </ul>
+
+    <h2>Looping Statements</h2>
+    <p>
+        Looping statements allow a block of code to be executed repeatedly
+        based on a condition.
+    </p>
+
+    <h2>1. for Loop</h2>
+    <p>
+        The <code>for</code> loop is used when the number of iterations is known
+        in advance.
+    </p>
+
+    <pre>
+for (let i = 1; i &lt;= 5; i++) {
+    console.log(i);
+}
+    </pre>
+
+    <div class="highlight">
+        <strong>Key Points:</strong>
+        <ul>
+            <li>Initialization, condition, and update are written in one line</li>
+            <li>Best when loop count is known</li>
+        </ul>
+    </div>
+
+    <h2>2. while Loop</h2>
+    <p>
+        The <code>while</code> loop executes as long as the specified condition
+        remains true.
+    </p>
+
+    <pre>
+let i = 1;
+while (i &lt;= 5) {
+    console.log(i);
+    i++;
+}
+    </pre>
+
+    <div class="highlight">
+        <strong>Key Points:</strong>
+        <ul>
+            <li>Condition is checked before execution</li>
+            <li>May execute zero times if condition is false</li>
+        </ul>
+    </div>
+
+    <h2>3. do-while Loop</h2>
+    <p>
+        The <code>do-while</code> loop executes the code block at least once,
+        even if the condition is false.
+    </p>
+
+    <pre>
+let i = 1;
+do {
+    console.log(i);
+    i++;
+} while (i &lt;= 5);
+    </pre>
+
+    <div class="highlight">
+        <strong>Key Points:</strong>
+        <ul>
+            <li>Condition is checked after execution</li>
+            <li>Executes at least once</li>
+        </ul>
+    </div>
+
+    <h2>Difference Between for, while, and do-while Loops</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0" width="100%">
+        <tr style="background-color:#3498db; color:white;">
+            <th>Feature</th>
+            <th>for Loop</th>
+            <th>while Loop</th>
+            <th>do-while Loop</th>
+        </tr>
+        <tr>
+            <td>Condition Check</td>
+            <td>Before execution</td>
+            <td>Before execution</td>
+            <td>After execution</td>
+        </tr>
+        <tr>
+            <td>Minimum Execution</td>
+            <td>0 times</td>
+            <td>0 times</td>
+            <td>At least once</td>
+        </tr>
+        <tr>
+            <td>Best Used When</td>
+            <td>Iterations are known</td>
+            <td>Condition-based loops</td>
+            <td>Loop must run once</td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>

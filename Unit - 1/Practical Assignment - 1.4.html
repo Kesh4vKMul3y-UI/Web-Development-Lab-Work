@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Difference Between OL and UL Tags</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 25px;
+        }
+
+        p {
+            color: #555;
+        }
+
+        code {
+            background-color: #eef;
+            padding: 3px 6px;
+            border-radius: 4px;
+        }
+
+        pre {
+            background-color: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+
+        .example-box {
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-left: 5px solid #3498db;
+            margin: 15px 0;
+        }
+
+        ul.demo {
+            list-style-type: disc;
+        }
+
+        ol.demo {
+            list-style-type: decimal;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Difference Between &lt;ol&gt; and &lt;ul&gt; Tags</h1>
+
+    <h2>What are Lists in HTML?</h2>
+    <p>
+        HTML lists are used to group related items together in a structured
+        format. The two most commonly used list types are
+        <strong>ordered lists</strong> and <strong>unordered lists</strong>.
+    </p>
+
+    <h2>&lt;ol&gt; Tag (Ordered List)</h2>
+    <p>
+        The <strong>&lt;ol&gt;</strong> tag is used to create an
+        <strong>ordered list</strong>, where the items are displayed in a
+        specific sequence using numbers or letters.
+    </p>
+
+    <h3>Basic Structure of &lt;ol&gt;</h3>
+    <div class="example-box">
+        <pre>
+&lt;ol&gt;
+    &lt;li&gt;First Item&lt;/li&gt;
+    &lt;li&gt;Second Item&lt;/li&gt;
+    &lt;li&gt;Third Item&lt;/li&gt;
+&lt;/ol&gt;
+        </pre>
+    </div>
+
+    <h3>Example</h3>
+    <ol class="demo">
+        <li>Wake up</li>
+        <li>Brush teeth</li>
+        <li>Go to school</li>
+    </ol>
+
+    <p>
+        <strong>Used when:</strong> The order of items is important, such as
+        steps in a process, instructions, or rankings.
+    </p>
+
+    <h2>&lt;ul&gt; Tag (Unordered List)</h2>
+    <p>
+        The <strong>&lt;ul&gt;</strong> tag is used to create an
+        <strong>unordered list</strong>, where the items are displayed with
+        bullet points and no specific order.
+    </p>
+
+    <h3>Basic Structure of &lt;ul&gt;</h3>
+    <div class="example-box">
+        <pre>
+&lt;ul&gt;
+    &lt;li&gt;Item One&lt;/li&gt;
+    &lt;li&gt;Item Two&lt;/li&gt;
+    &lt;li&gt;Item Three&lt;/li&gt;
+&lt;/ul&gt;
+        </pre>
+    </div>
+
+    <h3>Example</h3>
+    <ul class="demo">
+        <li>Apples</li>
+        <li>Bananas</li>
+        <li>Oranges</li>
+    </ul>
+
+    <p>
+        <strong>Used when:</strong> The order of items does not matter, such as
+        lists of features, items, or options.
+    </p>
+
+    <h2>Key Differences Between &lt;ol&gt; and &lt;ul&gt;</h2>
+    <table border="1" cellpadding="10" cellspacing="0" width="100%">
+        <tr style="background-color:#3498db; color:white;">
+            <th>Feature</th>
+            <th>&lt;ol&gt;</th>
+            <th>&lt;ul&gt;</th>
+        </tr>
+        <tr>
+            <td>Type of List</td>
+            <td>Ordered</td>
+            <td>Unordered</td>
+        </tr>
+        <tr>
+            <td>Markers</td>
+            <td>Numbers / Letters</td>
+            <td>Bullets</td>
+        </tr>
+        <tr>
+            <td>Order Importance</td>
+            <td>Important</td>
+            <td>Not Important</td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>

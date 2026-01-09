@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Object Model (DOM)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 20px 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        p {
+            color: #555;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        code {
+            background-color: #eef;
+            padding: 4px 6px;
+            border-radius: 4px;
+        }
+
+        pre {
+            background-color: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+
+        .highlight {
+            background-color: #ecf0f1;
+            padding: 10px;
+            border-left: 5px solid #3498db;
+            margin: 15px 0;
+        }
+
+        button {
+            padding: 10px 15px;
+            background-color: #3498db;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Document Object Model (DOM)</h1>
+
+    <h2>What is the DOM?</h2>
+    <p>
+        The <strong>Document Object Model (DOM)</strong> is a programming
+        interface that represents an HTML document as a tree structure.
+        Each element in the document becomes an object that JavaScript can
+        access, modify, add, or remove.
+    </p>
+
+    <div class="highlight">
+        <strong>In simple terms:</strong>
+        <p>The DOM allows JavaScript to interact with and change HTML content dynamically.</p>
+    </div>
+
+    <h2>Selecting Elements in the DOM</h2>
+    <p>
+        JavaScript provides several methods to select HTML elements:
+    </p>
+
+    <ul>
+        <li><code>document.getElementById()</code></li>
+        <li><code>document.getElementsByClassName()</code></li>
+        <li><code>document.getElementsByTagName()</code></li>
+        <li><code>document.querySelector()</code></li>
+        <li><code>document.querySelectorAll()</code></li>
+    </ul>
+
+    <pre>
+let element = document.getElementById("demo");
+    </pre>
+
+    <h2>Using innerText</h2>
+    <p>
+        <code>innerText</code> is used to change or retrieve only the
+        <strong>text content</strong> of an element.
+        HTML tags are treated as plain text.
+    </p>
+
+    <pre>
+document.getElementById("text").innerText = "This text was changed using innerText";
+    </pre>
+
+    <p id="text">Original Text</p>
+    <button onclick="changeText()">Change using innerText</button>
+
+    <h2>Using innerHTML</h2>
+    <p>
+        <code>innerHTML</code> is used to change or retrieve the
+        <strong>HTML content</strong> inside an element.
+        It allows adding HTML tags dynamically.
+    </p>
+
+    <pre>
+document.getElementById("html").innerHTML = "&lt;b&gt;Bold text&lt;/b&gt; added using innerHTML";
+    </pre>
+
+    <p id="html">Original Content</p>
+    <button onclick="changeHTML()">Change using innerHTML</button>
+
+    <h2>Difference Between innerText and innerHTML</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0" width="100%">
+        <tr style="background-color:#3498db; color:white;">
+            <th>Feature</th>
+            <th>innerText</th>
+            <th>innerHTML</th>
+        </tr>
+        <tr>
+            <td>Handles HTML Tags</td>
+            <td>No</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <td>Used For</td>
+            <td>Text content only</td>
+            <td>HTML content</td>
+        </tr>
+        <tr>
+            <td>Security Risk</td>
+            <td>Safer</td>
+            <td>Can be risky if misused</td>
+        </tr>
+    </table>
+
+</div>
+
+<script>
+    function changeText() {
+        document.getElementById("text").innerText =
+            "Text updated using innerText";
+    }
+
+    function changeHTML() {
+        document.getElementById("html").innerHTML =
+            "<b>Bold</b> and <i>Italic</i> text added using innerHTML";
+    }
+</script>
+
+</body>
+</html>
